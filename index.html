@@ -3,121 +3,156 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yikai Hou (Kyle)</title>
+  <title>Yikai Hou 侯羿楷</title>
   <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #2563eb;
-      --border: #e2e8f0;
-      --tag-bg: #eff6ff;
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f172a;
-        --card: #1e293b;
-        --text: #f8fafc;
-        --muted: #94a3b8;
-        --accent: #60a5fa;
-        --border: #334155;
-        --tag-bg: #1e3a8a33;
-      }
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      padding: 2.5rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #ffffff;
+      color: #222222;
+      font-size: 16px;
+      line-height: 1.65;
+      padding: 48px 20px 80px;
     }
-    .container { max-width: 720px; margin: 0 auto; }
-    header { margin-bottom: 2.5rem; }
-    h1 { font-size: 2rem; margin-bottom: 0.6rem; }
-    .bio { color: var(--muted); font-size: 1.05rem; margin-bottom: 1.1rem; }
-    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.2rem; }
-    .tag {
-      background: var(--tag-bg);
-      color: var(--accent);
-      border: 1px solid var(--border);
-      padding: 0.2rem 0.65rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
+    main {
+      max-width: 760px;
+      margin: 0 auto;
     }
-    .links a {
-      color: var(--accent);
+    header {
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #111111;
+      margin-bottom: 6px;
+    }
+    h1 span.cn {
+      font-weight: 500;
+      font-size: 24px;
+      color: #444444;
+      margin-left: 6px;
+    }
+    .email {
+      font-size: 15px;
+      color: #555555;
+      margin-bottom: 18px;
+    }
+    p {
+      margin-bottom: 14px;
+      color: #262626;
+    }
+    a {
+      color: #1a56db;
       text-decoration: none;
-      margin-right: 1.2rem;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .nav-links {
+      margin: 18px 0 32px;
+      font-size: 15px;
+      color: #666666;
+    }
+    .nav-links a {
+      color: #222222;
       font-weight: 500;
     }
-    .links a:hover { text-decoration: underline; }
-    h2 { font-size: 1.25rem; margin-bottom: 1rem; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1rem;
+    section {
+      margin-top: 32px;
     }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem;
+    h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #111111;
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #eeeeee;
     }
-    .card h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
-    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 0.8rem; }
-    .card a { color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+    .item {
+      margin-bottom: 16px;
+    }
+    .item-title {
+      font-weight: 600;
+      color: #111111;
+    }
     footer {
-      margin-top: 3rem;
-      color: var(--muted);
-      font-size: 0.85rem;
-      text-align: center;
+      margin-top: 56px;
+      padding-top: 16px;
+      border-top: 1px solid #eeeeee;
+      font-size: 14px;
+      color: #666666;
     }
   </style>
 </head>
 <body>
-  <div class="container">
+  <main>
     <header>
-      <h1>Yikai Hou (Kyle)</h1>
-      <p class="bio">
-        A high school student passionate about programming, physics, and philosophy. 
-        Lover of <em>The Little Prince</em>, sonnets, and <strong>IU</strong>'s songs — 
-        trying to build thoughtful things with code while staying curious about the universe and human nature.
-      </p>
-      <div class="tags">
-        <span class="tag">💻 Programming</span>
-        <span class="tag">⚛️ Physics</span>
-        <span class="tag">🏛️ Philosophy</span>
-        <span class="tag">🌹 The Little Prince & Sonnets</span>
-        <span class="tag">🎧 IU (Uaena)</span>
-      </div>
-      <div class="links">
-        <a href="https://github.com/你的GitHub用户名" target="_blank">GitHub</a>
-        <a href="mailto:you@example.com">Email</a>
-        <a href="#">Notes & Essays</a>
-      </div>
+      <h1>Yikai Hou <span class="cn">侯亦凯</span></h1>
+      <div class="email">your_email [at] example [dot] com</div>
     </header>
 
-    <section>
-      <h2>Projects & Explorations</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Code & Systems</h3>
-          <p>Software tools, C++/Python experiments, and algorithms I build while learning computer science.</p>
-          <a href="https://github.com/你的GitHub用户名" target="_blank">Explore Repositories →</a>
-        </div>
-        <div class="card">
-          <h3>Physics, Philosophy & Readings</h3>
-          <p>Reflections on physical laws, philosophical thoughts, and notes inspired by my favorite books and music.</p>
-          <a href="#">Read Notes →</a>
-        </div>
+    <section aria-label="About">
+      <p>
+        I am a high school student passionate about programming, physics, and philosophy. My interests span
+        writing code, exploring how physical laws describe the universe, and reflecting on deeper philosophical
+        questions about thought, reality, and human nature.
+      </p>
+      <p>
+        Outside of technical and analytical exploration, I enjoy reading <em>The Little Prince</em> and sonnets,
+        and listening to <strong>IU</strong>'s music. I like keeping things simple, thoughtful, and curious while
+        learning and building projects step by step.
+      </p>
+      <p>
+        Here I keep a lightweight overview of what I am working on, reading, and thinking about. Feel free to
+        reach out if you want to chat about code, physics, philosophy, books, or music.
+      </p>
+    </section>
+
+    <div class="nav-links">
+      <a href="https://github.com/你的GitHub用户名" target="_blank">GitHub</a> /
+      <a href="#projects">Projects</a> /
+      <a href="#reading">Reading &amp; Music</a> /
+      <a href="mailto:your_email@example.com">Email</a>
+    </div>
+
+    <section id="projects">
+      <h2>Projects &amp; Explorations</h2>
+      <div class="item">
+        <div class="item-title">Code &amp; Systems</div>
+        <p>
+          Small tools, experiments, and learning projects written while practicing programming and problem solving.
+          More details will be added as repositories grow.
+        </p>
+      </div>
+      <div class="item">
+        <div class="item-title">Physics &amp; Philosophy Notes</div>
+        <p>
+          Personal notes and questions on mechanics, waves, perception, minds, and the quiet connections between
+          formal logic and lived experience.
+        </p>
       </div>
     </section>
 
+    <section id="reading">
+      <h2>Books &amp; Music</h2>
+      <p>
+        <strong>Books:</strong> <em>The Little Prince</em>, sonnets, and short reflections on simplicity and meaning.
+      </p>
+      <p>
+        <strong>Music:</strong> Longtime listener of <strong>IU</strong> — favorite tracks and albums often accompany late
+        study sessions and quiet walks.
+      </p>
+    </section>
+
     <footer>
-      "What is essential is invisible to the eye." · © 2026 Yikai Hou
+      "What is essential is invisible to the eye." · Yikai Hou
     </footer>
-  </div>
+  </main>
 </body>
 </html>
